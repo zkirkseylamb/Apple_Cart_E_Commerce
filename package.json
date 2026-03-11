@@ -1,0 +1,24 @@
+{
+  "name": "apple_cart_e_commerce_ui",
+  "version": "1.0.0",
+  "description": "e-commerce UI with HTML, ScSS, Vite and JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "Zawadi Kirksey-Lamb",
+  "license": "MIT",
+  "devDependencies": {
+    "sass": "^1.97.3",
+    "vite": "^7.3.1"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^6.7.2"
+  },
+  "files.associations": {
+    "*.scss": "scss"
+  }
+}
